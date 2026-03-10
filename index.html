@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Poster SVG Angkasa - Ariqa TMD 4B</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        svg {
+            background-color: #000;
+            box-shadow: 0 0 50px rgba(0,0,0,0.8);
+        }
+    </style>
+</head>
+<body>
+
+    <svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+        
+        <defs>
+            <linearGradient id="gradLangit" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#0b3d91; stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#000000; stop-opacity:1" />
+            </linearGradient>
+
+            <linearGradient id="gradPlanet" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" style="stop-color:#F4F4F4; stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#57595B; stop-opacity:1" />
+            </linearGradient>
+        </defs>
+
+        <rect width="800" height="500" fill="url(#gradLangit)" />
+
+        <polygon points="100,50 102,56 108,56 103,60 105,66 100,62 95,66 97,60 92,56 98,56" fill="#ffc371" />
+        <polygon points="300,120 302,126 308,126 303,130 305,136 300,132 295,136 297,130 292,126 298,126" fill="white" opacity="0.8" />
+        <polygon points="500,80 502,86 508,86 503,90 505,96 500,92 495,96 497,90 492,86 498,86" fill="#ffc371" />
+        <polygon points="720,250 722,256 728,256 723,260 725,266 720,262 715,266 717,260 712,256 718,256" fill="white" />
+        <polygon points="150,420 152,426 158,426 153,430 155,436 150,432 145,436 147,430 142,426 148,426" fill="#ffc371" />
+        <polygon points="600,400 602,406 608,406 603,410 605,416 600,412 595,416 597,410 592,406 598,406" fill="white" opacity="0.6" />
+
+        <circle cx="650" cy="150" r="80" fill="url(#gradPlanet)" />
+
+        <text x="100" y="240" font-family="Arial, sans-serif" font-size="70" font-weight="bold" fill="white">
+            SPACE
+        </text>
+
+        <text x="100" y="300" font-family="Arial, sans-serif" font-size="45" font-weight="bold" 
+              fill="none" stroke="#ffc371" stroke-width="2">
+            EXPLORE
+        </text>
+
+        <rect x="100" y="320" width="230" height="5" fill="#ffc371" />
+
+        <text x="100" y="355" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffc371" style="letter-spacing: 2px;">
+            HTML5 CANVAS SVG 
+        </text>
+
+    </svg>
+
+</body>
+</html>
